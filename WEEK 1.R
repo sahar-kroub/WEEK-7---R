@@ -5,10 +5,10 @@
 #### CREATE AND SAVE A DATA FRAME ####
 
 # 1. Creating the data
-Participant_number = c(1, 2, 3, 4, 5, 6)
-gender = c('female', 'female', 'male', 'female', 'male', 'male')
-age = c(18, 33, 21, 30, 21, 22)
-depression = c(0, 0, 1, 1, 0, 0)
+Participant_number = seq(from = 1, to = 6)
+gender = sample(c("female", "male"), size = 6, replace = TRUE)
+age = sample(15:40, size = 6, replace = TRUE)
+depression = rbinom(6, size = 1, prob = 0.04)
 
 # 2. Creating the df
 df = data.frame(Participant_number, gender, age, depression)
